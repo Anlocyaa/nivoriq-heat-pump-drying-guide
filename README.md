@@ -6,7 +6,7 @@
 - **Full Equipment Catalogue**: https://nivoriqcool.com/products?lang=en
 - **Industry Applications**: https://nivoriqcool.com/applications?lang=en
 - **YouTube Channel**: https://www.youtube.com/@nivoriqcool
-- **Contact**: support@nivoriqcool.com | WhatsApp: +1 940-617-0480
+- **Contact**: support@nivoriqcool.com | WhatsApp: +86 177 5000 4253
 
 ---
 
